@@ -1,0 +1,22 @@
+name: lodol
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - workflow-automation
+    - automation
+    - remote
+about:
+  title: Lodol
+  description: Build, run and fix workflows that keep running across 3,950+ apps, from any AI assistant
+  icon: https://www.lodol.com/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.lodol.com/mcp
+oauth:
+  - provider: lodol
+    secret: lodol.personal_access_token
+    env: LODOL_PERSONAL_ACCESS_TOKEN
